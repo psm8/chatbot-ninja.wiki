@@ -4,29 +4,19 @@
 
 ## t1
 
-### p1
+### fastText - library for efficient learning of word representations and sentence classification
 
 t1
-
-### p2
 
 * a1
 * a2
 * a3
 
-## t2
-
-### p3
-* a1
-* a2
-
-## t3
-
-### p4
+### Spacy - Natural Language Processing
 
 t3
 
-### p5
+### nltk - Natural Language Tool Kit
 
 t4
 
