@@ -1,8 +1,10 @@
 # Conversation(dataset) preprocessing for Neural Net 
 
-## Introduction
+## NLU Natural Language Understanding
 
-## t1
+### Rasa Core
+
+### Rasa NLU
 
 ### fastText - library for efficient learning of word representations and sentence classification
 
