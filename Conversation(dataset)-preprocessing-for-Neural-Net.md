@@ -7,8 +7,6 @@ https://www.senseforth.ai/conversational-ai/chatbots-create-engaging-conversatio
 
 ### Spacy - Natural Language Processing
 
-t3
-
 ### tensorflow_embedding
 
 ### Spacy vs tensorflow_embedding
