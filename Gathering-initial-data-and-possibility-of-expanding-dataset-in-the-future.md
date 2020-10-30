@@ -14,4 +14,4 @@ After the initial step of training ai with the first dataset the next step is to
 
 We are planning to use below datasets:
 
-https://www.kaggle.com/thoughtvector/customer-support-on-twitter
+* https://www.kaggle.com/thoughtvector/customer-support-on-twitter
