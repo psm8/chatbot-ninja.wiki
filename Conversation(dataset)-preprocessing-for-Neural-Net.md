@@ -1,14 +1,9 @@
 # Conversation(dataset) preprocessing for Neural Net 
 
+## NLP vs NLU
+https://www.senseforth.ai/conversational-ai/chatbots-create-engaging-conversations/
+
 ## NLP Natural Language Processing options
-
-### fastText - library for efficient learning of word representations and sentence classification
-
-t1
-
-* a1
-* a2
-* a3
 
 ### Spacy - Natural Language Processing
 
