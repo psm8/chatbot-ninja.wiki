@@ -22,7 +22,7 @@ For more information ,please refer the below link https://rasa.com/docs/nlu/choo
 We chose tensorflow embedding, because we want our chatbot to be maximally universal.
 ***
 
-## Glossary
+## Useful links
 
-+ *g1* 
++ *https://intrasee.com/blog/alphago-zero-a-critical-lesson-for-chatbot-implementations/* 
 + *g2* 
