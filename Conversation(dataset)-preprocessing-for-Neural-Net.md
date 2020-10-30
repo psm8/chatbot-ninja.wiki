@@ -1,6 +1,6 @@
 # Conversation(dataset) preprocessing for Neural Net 
 
-## NLP Natural Language Processing
+## NLP Natural Language Processing options
 
 ### fastText - library for efficient learning of word representations and sentence classification
 
@@ -24,7 +24,7 @@ The tensorflow embedding pipeline doesn’t use any pre-trained word vectors,it 
 
 For more information ,please refer the below link https://rasa.com/docs/nlu/choosing_pipeline/
 
-
+## NLP Natural Language Processing choice
 ***
 
 ## Glossary
