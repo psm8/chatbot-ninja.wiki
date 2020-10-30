@@ -24,5 +24,4 @@ We chose tensorflow embedding, because we want our chatbot to be maximally unive
 
 ## Useful links
 
-+ *https://intrasee.com/blog/alphago-zero-a-critical-lesson-for-chatbot-implementations/* 
-+ *g2* 
++ *https://intrasee.com/blog/alphago-zero-a-critical-lesson-for-chatbot-implementations/*  
