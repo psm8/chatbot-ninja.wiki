@@ -25,6 +25,8 @@ The tensorflow embedding pipeline doesn’t use any pre-trained word vectors,it 
 For more information ,please refer the below link https://rasa.com/docs/nlu/choosing_pipeline/
 
 ## NLP Natural Language Processing choice
+
+We chose tensorflow embedding, because we want our chatbot to be maximally universal.
 ***
 
 ## Glossary
